@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "wuxingrealm:block/jelly_tendril"
+    },
+    "tip=true": {
+      "model": "wuxingrealm:block/jelly_tendril_tip"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/ladder",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "wuxingrealm:block/rootwood_ladder",
+    "texture": "wuxingrealm:block/rootwood_ladder"
+  }
+}

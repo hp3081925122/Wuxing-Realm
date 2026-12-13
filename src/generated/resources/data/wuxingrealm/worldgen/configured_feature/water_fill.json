@@ -1,0 +1,14 @@
+{
+  "type": "wuxingrealm:fluid_fill",
+  "config": {
+    "biomes": "wuxingrealm:abyssal_marsh",
+    "fluid": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    "level": 64,
+    "max_depth": 8
+  }
+}

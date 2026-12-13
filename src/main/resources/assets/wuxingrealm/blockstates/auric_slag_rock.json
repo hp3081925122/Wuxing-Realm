@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/auric_slag_rock"
+      },
+      {
+        "model": "wuxingrealm:block/auric_slag_rock",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/auric_slag_rock",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/auric_slag_rock",
+        "y": 270
+      }
+    ]
+  }
+}

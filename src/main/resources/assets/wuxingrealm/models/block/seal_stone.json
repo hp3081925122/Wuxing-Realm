@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "wuxingrealm:block/seal_stone_end",
+    "side": "wuxingrealm:block/seal_stone_side"
+  }
+}

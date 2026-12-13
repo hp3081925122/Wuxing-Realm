@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "wuxingrealm:block/rust_stalactite"
+    },
+    "hanging=true": {
+      "model": "wuxingrealm:block/rust_stalactite_hanging"
+    }
+  }
+}

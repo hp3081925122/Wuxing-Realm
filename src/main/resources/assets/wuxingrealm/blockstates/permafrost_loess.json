@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/permafrost_loess"
+      },
+      {
+        "model": "wuxingrealm:block/permafrost_loess",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/permafrost_loess",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/permafrost_loess",
+        "y": 270
+      }
+    ]
+  }
+}

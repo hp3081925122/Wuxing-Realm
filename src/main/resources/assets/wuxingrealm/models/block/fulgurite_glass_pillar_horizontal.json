@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "wuxingrealm:block/fulgurite_glass_pillar_top",
+    "side": "wuxingrealm:block/fulgurite_glass_pillar"
+  }
+}

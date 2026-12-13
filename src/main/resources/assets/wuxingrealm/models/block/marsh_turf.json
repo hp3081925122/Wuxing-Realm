@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "wuxingrealm:block/marsh_turf_top",
+    "bottom": "wuxingrealm:block/abyssal_silt",
+    "side": "wuxingrealm:block/marsh_turf_side"
+  }
+}

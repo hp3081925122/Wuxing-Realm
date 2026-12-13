@@ -1,0 +1,209 @@
+{
+  "carvers": {},
+  "creature_spawn_probability": 0.22,
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 13621474,
+    "foliage_color": 8951454,
+    "grass_color": 10200748,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.008
+    },
+    "sky_color": 12372182,
+    "water_color": 8031388,
+    "water_fog_color": 3950676
+  },
+  "features": [
+    [
+      "wuxingrealm:seal_layer"
+    ],
+    [],
+    [
+      "wuxingrealm:colossal_sword",
+      "wuxingrealm:metal_magnetic_floating_ring",
+      "wuxingrealm:metal_ancient_sword_forge",
+      "wuxingrealm:metal_blade_outcrop",
+      "wuxingrealm:metal_star_crater",
+      "wuxingrealm:metal_gilded_forge_pillars",
+      "wuxingrealm:broken_sword_large",
+      "wuxingrealm:broken_sword_small",
+      "wuxingrealm:lodestone_pillar"
+    ],
+    [],
+    [],
+    [],
+    [
+      "wuxingrealm:ore_coal",
+      "wuxingrealm:ore_iron",
+      "wuxingrealm:ore_copper",
+      "wuxingrealm:ore_gold",
+      "wuxingrealm:ore_redstone",
+      "wuxingrealm:ore_lapis",
+      "wuxingrealm:ore_diamond",
+      "wuxingrealm:ore_iron_exposed",
+      "wuxingrealm:metal_crystal_ore",
+      "wuxingrealm:earth_crystal_ore"
+    ],
+    [],
+    [],
+    [
+      "wuxingrealm:metal_ground_cover"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "wuxingrealm:silver_ibex",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 13
+      },
+      {
+        "type": "wuxingrealm:steel_magpie",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 14
+      },
+      {
+        "type": "wuxingrealm:blade_vulture",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "wuxingrealm:lodestone_tortoise",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 13
+      },
+      {
+        "type": "wuxingrealm:star_ray",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "wuxingrealm:magnetic_raccoon",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "wuxingrealm:copper_pangolin",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "wuxingrealm:forge_cricket",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 16
+      },
+      {
+        "type": "wuxingrealm:anvil_ankylosaur",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:goat",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 5
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:zombie",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 95
+      },
+      {
+        "type": "minecraft:zombie_villager",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:skeleton",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:creeper",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:slime",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:witch",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "wuxingrealm:frost_lynx",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:astral_sentinel",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:foundry_bull",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:shrine_blade",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

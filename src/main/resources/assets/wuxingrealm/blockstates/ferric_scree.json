@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/ferric_scree"
+      },
+      {
+        "model": "wuxingrealm:block/ferric_scree",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/ferric_scree",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/ferric_scree",
+        "y": 270
+      }
+    ]
+  }
+}

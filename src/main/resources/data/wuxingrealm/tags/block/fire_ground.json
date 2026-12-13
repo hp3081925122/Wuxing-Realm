@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:scorched_earth",
+    "wuxingrealm:ash_soil",
+    "wuxingrealm:charred_rock",
+    "wuxingrealm:ochre_scoria",
+    "wuxingrealm:obsidian_flow_stone",
+    "wuxingrealm:ember_vein_rock",
+    "wuxingrealm:molten_crust",
+    "wuxingrealm:geyser_crust",
+    "wuxingrealm:sulfur_sinter_block",
+    "wuxingrealm:fumarole_vent_rock",
+    "wuxingrealm:columnar_basalt_rock",
+    "wuxingrealm:vitrified_slag_glass"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/star_iron_regolith"
+      },
+      {
+        "model": "wuxingrealm:block/star_iron_regolith",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/star_iron_regolith",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/star_iron_regolith",
+        "y": 270
+      }
+    ]
+  }
+}

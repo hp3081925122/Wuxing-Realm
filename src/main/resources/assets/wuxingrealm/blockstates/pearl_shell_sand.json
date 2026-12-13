@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/pearl_shell_sand"
+      },
+      {
+        "model": "wuxingrealm:block/pearl_shell_sand",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/pearl_shell_sand",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/pearl_shell_sand",
+        "y": 270
+      }
+    ]
+  }
+}

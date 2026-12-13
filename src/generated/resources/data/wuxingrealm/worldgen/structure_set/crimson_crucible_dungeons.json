@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 74926183,
+    "separation": 8,
+    "spacing": 20
+  },
+  "structures": [
+    {
+      "structure": "wuxingrealm:crimson_crucible_dungeon",
+      "weight": 1
+    }
+  ]
+}

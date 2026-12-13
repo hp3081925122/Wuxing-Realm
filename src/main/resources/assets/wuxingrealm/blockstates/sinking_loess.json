@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/sinking_loess"
+      },
+      {
+        "model": "wuxingrealm:block/sinking_loess",
+        "y": 180
+      }
+    ]
+  }
+}

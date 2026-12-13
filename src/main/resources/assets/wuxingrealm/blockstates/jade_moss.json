@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/jade_moss"
+      },
+      {
+        "model": "wuxingrealm:block/jade_moss",
+        "y": 180
+      }
+    ]
+  }
+}

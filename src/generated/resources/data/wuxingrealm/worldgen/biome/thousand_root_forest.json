@@ -1,0 +1,226 @@
+{
+  "carvers": {},
+  "creature_spawn_probability": 0.22,
+  "downfall": 0.9,
+  "effects": {
+    "fog_color": 13954270,
+    "foliage_color": 2914914,
+    "grass_color": 4165480,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "probability": 0.004
+    },
+    "sky_color": 10279108,
+    "water_color": 4103814,
+    "water_fog_color": 1855301
+  },
+  "features": [
+    [
+      "wuxingrealm:seal_layer"
+    ],
+    [
+      "wuxingrealm:wood_water_fill"
+    ],
+    [
+      "wuxingrealm:lake_tree"
+    ],
+    [],
+    [],
+    [],
+    [
+      "wuxingrealm:ore_coal",
+      "wuxingrealm:ore_iron",
+      "wuxingrealm:ore_copper",
+      "wuxingrealm:ore_gold",
+      "wuxingrealm:ore_redstone",
+      "wuxingrealm:ore_lapis",
+      "wuxingrealm:ore_diamond",
+      "wuxingrealm:wood_crystal_ore",
+      "wuxingrealm:earth_crystal_ore"
+    ],
+    [],
+    [],
+    [
+      "wuxingrealm:giant_tree_entrance",
+      "wuxingrealm:giant_tree",
+      "wuxingrealm:verdant_giant_bamboo_sanctuary",
+      "wuxingrealm:verdant_fairy_flower_ring",
+      "wuxingrealm:verdant_root_arch",
+      "wuxingrealm:verdant_jade_bamboo_grove",
+      "wuxingrealm:verdant_umbrella",
+      "wuxingrealm:verdant_giant_fern",
+      "wuxingrealm:rootwood_trees",
+      "wuxingrealm:spore_mushroom",
+      "wuxingrealm:verdant_horsetail",
+      "wuxingrealm:verdant_jade_pad",
+      "wuxingrealm:verdant_ground_cover"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "wuxingrealm:spore_frog",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 15
+      },
+      {
+        "type": "wuxingrealm:amber_stag_beetle",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "wuxingrealm:moss_tapir",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "wuxingrealm:tassel_hare",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 16
+      },
+      {
+        "type": "wuxingrealm:dew_moth",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 13
+      },
+      {
+        "type": "wuxingrealm:wreath_bee",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "wuxingrealm:bamboo_panda",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "wuxingrealm:jade_pheasant",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 15
+      },
+      {
+        "type": "wuxingrealm:bamboo_porcupine",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "minecraft:sheep",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 8
+      },
+      {
+        "type": "minecraft:pig",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 6
+      },
+      {
+        "type": "minecraft:chicken",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 6
+      },
+      {
+        "type": "minecraft:wolf",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 4
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:zombie",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 95
+      },
+      {
+        "type": "minecraft:zombie_villager",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:skeleton",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:creeper",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:slime",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:witch",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "wuxingrealm:root_warden",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:bloom_stag",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "wuxingrealm:bamboo_mantis",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.8
+}

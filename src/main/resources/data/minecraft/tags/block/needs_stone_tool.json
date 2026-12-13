@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:forged_iron_block",
+    "wuxingrealm:keen_steel_block",
+    "wuxingrealm:ancient_rusted_iron",
+    "wuxingrealm:gilded_sword_block",
+    "wuxingrealm:magnet_pillar",
+    "wuxingrealm:heavy_iron_chain",
+    "wuxingrealm:ember_vein_rock",
+    "wuxingrealm:geyser_crust",
+    "wuxingrealm:fire_geyser",
+    "wuxingrealm:tidal_prism_rock",
+    "wuxingrealm:spring_core",
+    "wuxingrealm:leyline_earth_stone",
+    "wuxingrealm:slag_crust_block",
+    "wuxingrealm:patina_glow_rock",
+    "wuxingrealm:corroded_chain",
+    "wuxingrealm:fumarole_vent_rock",
+    "wuxingrealm:columnar_basalt_rock",
+    "wuxingrealm:vitrified_slag_glass",
+    "wuxingrealm:star_iron_regolith",
+    "wuxingrealm:polarized_magnet_stone",
+    "wuxingrealm:auric_slag_rock"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "wuxingrealm:block/umbrella_stalk_top",
+    "side": "wuxingrealm:block/umbrella_stalk"
+  }
+}

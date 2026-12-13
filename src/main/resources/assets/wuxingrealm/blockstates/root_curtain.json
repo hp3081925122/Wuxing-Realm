@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "wuxingrealm:block/root_curtain"
+    },
+    "tip=true": {
+      "model": "wuxingrealm:block/root_curtain_tip"
+    }
+  }
+}

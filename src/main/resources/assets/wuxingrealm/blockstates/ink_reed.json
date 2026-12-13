@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "wuxingrealm:block/ink_reed_bottom"
+    },
+    "half=upper": {
+      "model": "wuxingrealm:block/ink_reed_top"
+    }
+  }
+}

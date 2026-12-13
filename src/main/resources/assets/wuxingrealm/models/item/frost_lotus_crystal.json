@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wuxingrealm:block/frost_lotus_crystal"
+  }
+}

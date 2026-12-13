@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "wuxingrealm:block/rosy_plume_coral_block"
+  }
+}

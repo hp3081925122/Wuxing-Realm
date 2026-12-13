@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/horsetail"
+      },
+      {
+        "model": "wuxingrealm:block/horsetail",
+        "y": 90
+      }
+    ]
+  }
+}

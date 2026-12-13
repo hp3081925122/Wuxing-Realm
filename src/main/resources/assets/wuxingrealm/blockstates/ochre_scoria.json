@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/ochre_scoria"
+      },
+      {
+        "model": "wuxingrealm:block/ochre_scoria",
+        "y": 180
+      }
+    ]
+  }
+}

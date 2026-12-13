@@ -1,0 +1,95 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/alchemy_crucible_hall",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 4
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/smelting_armory",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 4
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/charred_scriptorium",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 4
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/sulfur_bath_quarters",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 3
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/cinder_prison",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 3
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/corridor_straight",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 3
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/corridor_geyser_trap",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 2
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/corridor_cross",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 2
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/corridor_t_junction",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 2
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "wuxingrealm:crimson_dungeon/corridor_stairs_down",
+        "processors": "wuxingrealm:crimson_dungeon_degradation",
+        "projection": "rigid"
+      },
+      "weight": 2
+    }
+  ],
+  "fallback": "wuxingrealm:crimson_dungeon/terminators"
+}

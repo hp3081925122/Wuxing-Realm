@@ -1,0 +1,197 @@
+{
+  "carvers": {},
+  "creature_spawn_probability": 0.22,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 8009768,
+    "foliage_color": 10260102,
+    "grass_color": 9196094,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.024
+    },
+    "sky_color": 10375224,
+    "water_color": 5910052,
+    "water_fog_color": 2889234
+  },
+  "features": [
+    [
+      "wuxingrealm:seal_layer"
+    ],
+    [
+      "wuxingrealm:lava_fill"
+    ],
+    [
+      "wuxingrealm:colossal_volcano",
+      "wuxingrealm:fire_boiling_terrace",
+      "wuxingrealm:fire_vitrified_sanctum",
+      "wuxingrealm:fire_obsidian_flow",
+      "wuxingrealm:fire_flame_arch",
+      "wuxingrealm:fire_magma_chimney",
+      "wuxingrealm:fire_basalt_pillars",
+      "wuxingrealm:fire_vent"
+    ],
+    [],
+    [],
+    [],
+    [
+      "wuxingrealm:ore_coal",
+      "wuxingrealm:ore_iron",
+      "wuxingrealm:ore_copper",
+      "wuxingrealm:ore_gold",
+      "wuxingrealm:ore_redstone",
+      "wuxingrealm:ore_lapis",
+      "wuxingrealm:ore_diamond",
+      "wuxingrealm:fire_crystal_ore",
+      "wuxingrealm:earth_crystal_ore"
+    ],
+    [],
+    [],
+    [
+      "wuxingrealm:fire_ground_cover"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "wuxingrealm:ember_newt",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 15
+      },
+      {
+        "type": "wuxingrealm:cinder_fox",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 11
+      },
+      {
+        "type": "wuxingrealm:magma_rhino",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "wuxingrealm:sulfur_snail",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 15
+      },
+      {
+        "type": "wuxingrealm:geyser_flamingo",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 12
+      },
+      {
+        "type": "wuxingrealm:spring_capybara",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 7
+      },
+      {
+        "type": "wuxingrealm:glass_bat",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 14
+      },
+      {
+        "type": "wuxingrealm:ash_jerboa",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 15
+      },
+      {
+        "type": "wuxingrealm:obsidian_frill",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 7
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:spider",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:zombie",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 95
+      },
+      {
+        "type": "minecraft:zombie_villager",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:skeleton",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:creeper",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:slime",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:witch",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "wuxingrealm:caldera_boar",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:sinter_crab",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "wuxingrealm:obsidian_cobra",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 2.0
+}

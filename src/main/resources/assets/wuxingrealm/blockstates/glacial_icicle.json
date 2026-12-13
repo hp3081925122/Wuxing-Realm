@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "wuxingrealm:block/glacial_icicle"
+    },
+    "hanging=true": {
+      "model": "wuxingrealm:block/glacial_icicle_hanging"
+    }
+  }
+}

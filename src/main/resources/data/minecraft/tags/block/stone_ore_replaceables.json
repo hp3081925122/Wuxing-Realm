@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:ferric_stone",
+    "wuxingrealm:frost_blade_rock",
+    "wuxingrealm:rusted_stone",
+    "wuxingrealm:charred_rock",
+    "wuxingrealm:ochre_scoria",
+    "wuxingrealm:obsidian_flow_stone",
+    "wuxingrealm:ember_vein_rock",
+    "wuxingrealm:abyssal_slate",
+    "wuxingrealm:mist_limestone",
+    "wuxingrealm:tidal_prism_rock",
+    "wuxingrealm:sulfur_sinter_block",
+    "wuxingrealm:columnar_basalt_rock",
+    "wuxingrealm:star_iron_regolith",
+    "wuxingrealm:polarized_magnet_stone",
+    "wuxingrealm:auric_slag_rock",
+    "wuxingrealm:weathered_abyss_karst",
+    "wuxingrealm:barnacle_reef_rock"
+  ]
+}

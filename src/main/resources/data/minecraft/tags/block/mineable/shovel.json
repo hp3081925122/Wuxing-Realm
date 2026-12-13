@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:verdant_turf",
+    "wuxingrealm:spirit_loam",
+    "wuxingrealm:leaf_mold",
+    "wuxingrealm:ferric_scree",
+    "wuxingrealm:scorched_earth",
+    "wuxingrealm:ash_soil",
+    "wuxingrealm:volcanic_ash_carpet",
+    "wuxingrealm:marsh_turf",
+    "wuxingrealm:abyssal_silt",
+    "wuxingrealm:pond_silt",
+    "wuxingrealm:cracked_loess",
+    "wuxingrealm:sinking_loess",
+    "wuxingrealm:rust_mire",
+    "wuxingrealm:rust_silt",
+    "wuxingrealm:meadow_turf",
+    "wuxingrealm:bamboo_litter",
+    "wuxingrealm:pearl_shell_sand",
+    "wuxingrealm:desiccated_loam",
+    "wuxingrealm:ash_mycelium_earth",
+    "wuxingrealm:rime_snow_drift",
+    "wuxingrealm:gilded_dune_sand"
+  ]
+}

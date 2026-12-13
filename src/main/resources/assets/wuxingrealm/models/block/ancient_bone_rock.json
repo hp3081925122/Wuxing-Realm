@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "wuxingrealm:block/ancient_bone_rock_top",
+    "side": "wuxingrealm:block/ancient_bone_rock"
+  }
+}

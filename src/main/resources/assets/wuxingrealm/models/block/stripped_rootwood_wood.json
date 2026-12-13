@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "wuxingrealm:block/stripped_rootwood_log",
+    "side": "wuxingrealm:block/stripped_rootwood_log"
+  }
+}

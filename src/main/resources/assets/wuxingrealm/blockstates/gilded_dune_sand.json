@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/gilded_dune_sand"
+      },
+      {
+        "model": "wuxingrealm:block/gilded_dune_sand",
+        "y": 180
+      }
+    ]
+  }
+}

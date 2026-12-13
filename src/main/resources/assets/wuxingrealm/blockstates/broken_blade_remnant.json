@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wuxingrealm:block/broken_blade_remnant"
+    },
+    "facing=east": {
+      "model": "wuxingrealm:block/broken_blade_remnant",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wuxingrealm:block/broken_blade_remnant",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wuxingrealm:block/broken_blade_remnant",
+      "y": 270
+    }
+  }
+}

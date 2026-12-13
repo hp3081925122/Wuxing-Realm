@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "wuxingrealm:block/sulfur_sinter_block"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "wuxingrealm:block/weathered_abyss_karst_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": [
+      { "model": "wuxingrealm:block/weathered_abyss_karst" },
+      { "model": "wuxingrealm:block/weathered_abyss_karst", "y": 90 },
+      { "model": "wuxingrealm:block/weathered_abyss_karst", "y": 180 },
+      { "model": "wuxingrealm:block/weathered_abyss_karst", "y": 270 }
+    ],
+    "axis=z": {
+      "model": "wuxingrealm:block/weathered_abyss_karst_horizontal",
+      "x": 90
+    }
+  }
+}

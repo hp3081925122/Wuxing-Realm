@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/meadow_turf"
+      },
+      {
+        "model": "wuxingrealm:block/meadow_turf",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/meadow_turf",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/meadow_turf",
+        "y": 270
+      }
+    ]
+  }
+}

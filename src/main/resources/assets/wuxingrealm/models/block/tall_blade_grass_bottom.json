@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "wuxingrealm:block/tall_blade_grass_bottom"
+  }
+}

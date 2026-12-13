@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/mist_lily_pad"
+      },
+      {
+        "model": "wuxingrealm:block/mist_lily_pad",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/mist_lily_pad",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/mist_lily_pad",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/jade_bamboo_leaves"
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_leaves",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_leaves",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_leaves",
+        "y": 270
+      }
+    ]
+  }
+}

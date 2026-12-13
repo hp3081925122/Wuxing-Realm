@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/scorched_earth"
+      },
+      {
+        "model": "wuxingrealm:block/scorched_earth",
+        "y": 180
+      }
+    ]
+  }
+}

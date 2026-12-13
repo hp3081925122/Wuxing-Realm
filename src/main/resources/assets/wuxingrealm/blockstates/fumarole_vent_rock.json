@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/fumarole_vent_rock"
+      },
+      {
+        "model": "wuxingrealm:block/fumarole_vent_rock",
+        "y": 180
+      }
+    ]
+  }
+}

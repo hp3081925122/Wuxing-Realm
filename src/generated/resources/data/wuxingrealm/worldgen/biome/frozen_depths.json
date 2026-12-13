@@ -1,0 +1,115 @@
+{
+  "carvers": {},
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 11127008,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:snowflake"
+      },
+      "probability": 0.006
+    },
+    "sky_color": 12113130,
+    "water_color": 7317724,
+    "water_fog_color": 3828378
+  },
+  "features": [
+    [
+      "wuxingrealm:seal_layer"
+    ],
+    [],
+    [
+      "wuxingrealm:frozen_glacial_vault",
+      "wuxingrealm:frozen_ember_sanctum",
+      "wuxingrealm:frozen_hoarfrost_ring",
+      "wuxingrealm:frozen_prism_spires",
+      "wuxingrealm:frozen_snow_ridges"
+    ],
+    [],
+    [],
+    [],
+    [
+      "wuxingrealm:under_ore_coal",
+      "wuxingrealm:under_ore_iron",
+      "wuxingrealm:under_ore_copper",
+      "wuxingrealm:under_ore_gold",
+      "wuxingrealm:under_ore_diamond",
+      "wuxingrealm:deep_earth_crystal_ore"
+    ],
+    [
+      "wuxingrealm:frozen_cascade_pillars"
+    ],
+    [],
+    [
+      "wuxingrealm:frozen_ground_cover"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {
+    "minecraft:creeper": {
+      "charge": 0.7,
+      "energy_budget": 0.15
+    },
+    "minecraft:spider": {
+      "charge": 0.7,
+      "energy_budget": 0.15
+    },
+    "minecraft:stray": {
+      "charge": 0.7,
+      "energy_budget": 0.15
+    },
+    "minecraft:zombie": {
+      "charge": 0.7,
+      "energy_budget": 0.15
+    }
+  },
+  "spawners": {
+    "ambient": [
+      {
+        "type": "minecraft:bat",
+        "maxCount": 8,
+        "minCount": 8,
+        "weight": 10
+      }
+    ],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:zombie",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 80
+      },
+      {
+        "type": "minecraft:stray",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 80
+      },
+      {
+        "type": "minecraft:spider",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 60
+      },
+      {
+        "type": "minecraft:creeper",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 60
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": -0.7
+}

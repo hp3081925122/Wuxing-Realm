@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:wood_crystal_ore",
+    "wuxingrealm:fire_crystal_ore",
+    "wuxingrealm:metal_crystal_ore",
+    "wuxingrealm:water_crystal_ore",
+    "wuxingrealm:earth_crystal_ore",
+    "wuxingrealm:deep_earth_crystal_ore",
+    "wuxingrealm:lodestone_core",
+    "wuxingrealm:obsidian_flow_stone",
+    "wuxingrealm:magnetic_levitation_core",
+    "wuxingrealm:tempered_bronze_plate",
+    "wuxingrealm:quenched_anvil_block"
+  ]
+}

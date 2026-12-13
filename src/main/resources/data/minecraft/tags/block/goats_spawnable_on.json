@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:ferric_scree",
+    "wuxingrealm:ferric_stone",
+    "wuxingrealm:frost_blade_rock",
+    "wuxingrealm:rusted_stone",
+    "wuxingrealm:star_iron_regolith",
+    "wuxingrealm:polarized_magnet_stone",
+    "wuxingrealm:auric_slag_rock"
+  ]
+}

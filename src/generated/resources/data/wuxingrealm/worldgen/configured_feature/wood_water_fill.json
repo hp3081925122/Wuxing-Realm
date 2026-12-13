@@ -1,0 +1,14 @@
+{
+  "type": "wuxingrealm:fluid_fill",
+  "config": {
+    "biomes": "wuxingrealm:thousand_root_forest",
+    "fluid": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    },
+    "level": 64,
+    "max_depth": 12
+  }
+}

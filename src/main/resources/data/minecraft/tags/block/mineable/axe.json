@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:rootwood_log",
+    "wuxingrealm:rootwood_wood",
+    "wuxingrealm:stripped_rootwood_log",
+    "wuxingrealm:stripped_rootwood_wood",
+    "wuxingrealm:rootwood_planks",
+    "wuxingrealm:rootwood_ladder",
+    "wuxingrealm:spore_stem",
+    "wuxingrealm:spore_cap",
+    "wuxingrealm:umbrella_stalk",
+    "wuxingrealm:ember_pod",
+    "wuxingrealm:veined_rootwood",
+    "wuxingrealm:amber_resin_block",
+    "wuxingrealm:jade_bamboo_stalk",
+    "wuxingrealm:giant_jade_bamboo",
+    "wuxingrealm:jade_bamboo_shoot"
+  ]
+}

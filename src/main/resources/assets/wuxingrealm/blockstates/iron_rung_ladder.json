@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "wuxingrealm:block/iron_rung_ladder",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "wuxingrealm:block/iron_rung_ladder"
+    },
+    "facing=south": {
+      "model": "wuxingrealm:block/iron_rung_ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wuxingrealm:block/iron_rung_ladder",
+      "y": 270
+    }
+  }
+}

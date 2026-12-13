@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/ash_soil"
+      },
+      {
+        "model": "wuxingrealm:block/ash_soil",
+        "y": 180
+      }
+    ]
+  }
+}

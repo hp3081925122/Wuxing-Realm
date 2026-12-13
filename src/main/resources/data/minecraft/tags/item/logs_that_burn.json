@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:rootwood_log",
+    "wuxingrealm:rootwood_wood",
+    "wuxingrealm:stripped_rootwood_log",
+    "wuxingrealm:stripped_rootwood_wood",
+    "wuxingrealm:veined_rootwood"
+  ]
+}

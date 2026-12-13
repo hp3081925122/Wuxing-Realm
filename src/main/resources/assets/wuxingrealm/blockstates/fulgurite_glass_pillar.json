@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "wuxingrealm:block/fulgurite_glass_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "wuxingrealm:block/fulgurite_glass_pillar"
+    },
+    "axis=z": {
+      "model": "wuxingrealm:block/fulgurite_glass_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

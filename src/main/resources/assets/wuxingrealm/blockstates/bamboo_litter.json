@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/bamboo_litter"
+      },
+      {
+        "model": "wuxingrealm:block/bamboo_litter",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/bamboo_litter",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/bamboo_litter",
+        "y": 270
+      }
+    ]
+  }
+}

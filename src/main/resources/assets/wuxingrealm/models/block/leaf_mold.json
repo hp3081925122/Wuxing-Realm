@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "wuxingrealm:block/leaf_mold_top",
+    "bottom": "wuxingrealm:block/spirit_loam",
+    "side": "wuxingrealm:block/leaf_mold_side",
+    "particle": "wuxingrealm:block/spirit_loam"
+  }
+}

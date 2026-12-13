@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "hanging=false": [
+      {
+        "model": "wuxingrealm:block/verdigris_lichen"
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen",
+        "y": 270
+      }
+    ],
+    "hanging=true": [
+      {
+        "model": "wuxingrealm:block/verdigris_lichen_hanging"
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen_hanging",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen_hanging",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/verdigris_lichen_hanging",
+        "y": 270
+      }
+    ]
+  }
+}

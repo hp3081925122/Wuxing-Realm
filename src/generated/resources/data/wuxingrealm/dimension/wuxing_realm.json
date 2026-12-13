@@ -1,0 +1,18 @@
+{
+  "type": "wuxingrealm:wuxing_realm",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "wuxingrealm:wuxing",
+      "fire": "wuxingrealm:ember_plains",
+      "metal": "wuxingrealm:blade_ridges",
+      "under_fire": "wuxingrealm:frozen_depths",
+      "under_metal": "wuxingrealm:rust_abyss",
+      "under_water": "wuxingrealm:parched_sands",
+      "under_wood": "wuxingrealm:withered_soil",
+      "water": "wuxingrealm:abyssal_marsh",
+      "wood": "wuxingrealm:thousand_root_forest"
+    },
+    "settings": "wuxingrealm:wuxing_realm"
+  }
+}

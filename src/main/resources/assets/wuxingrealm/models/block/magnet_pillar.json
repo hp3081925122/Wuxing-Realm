@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "wuxingrealm:block/magnet_pillar_top",
+    "side": "wuxingrealm:block/magnet_pillar_side"
+  }
+}

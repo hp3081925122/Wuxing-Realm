@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/rust_mire"
+      },
+      {
+        "model": "wuxingrealm:block/rust_mire",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/rust_mire",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/rust_mire",
+        "y": 270
+      }
+    ]
+  }
+}

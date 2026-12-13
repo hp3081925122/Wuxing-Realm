@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/volcanic_ash_carpet"
+      },
+      {
+        "model": "wuxingrealm:block/volcanic_ash_carpet",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/volcanic_ash_carpet",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/volcanic_ash_carpet",
+        "y": 270
+      }
+    ]
+  }
+}

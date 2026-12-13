@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "wuxingrealm:block/tall_blade_grass_bottom"
+    },
+    "half=upper": {
+      "model": "wuxingrealm:block/tall_blade_grass_top"
+    }
+  }
+}

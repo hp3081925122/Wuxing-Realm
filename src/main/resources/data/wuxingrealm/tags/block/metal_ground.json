@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "wuxingrealm:ferric_scree",
+    "wuxingrealm:ferric_stone",
+    "wuxingrealm:frost_blade_rock",
+    "wuxingrealm:rusted_stone",
+    "wuxingrealm:gilded_ferric_rock",
+    "wuxingrealm:star_iron_regolith",
+    "wuxingrealm:polarized_magnet_stone",
+    "wuxingrealm:tempered_bronze_plate",
+    "wuxingrealm:auric_slag_rock",
+    "wuxingrealm:quenched_anvil_block"
+  ]
+}

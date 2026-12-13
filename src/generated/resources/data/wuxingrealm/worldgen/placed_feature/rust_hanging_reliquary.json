@@ -1,0 +1,27 @@
+{
+  "feature": "wuxingrealm:rust_hanging_reliquary",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": -39
+        },
+        "min_inclusive": {
+          "absolute": -68
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

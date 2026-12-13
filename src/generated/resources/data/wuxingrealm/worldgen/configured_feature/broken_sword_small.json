@@ -1,0 +1,11 @@
+{
+  "type": "wuxingrealm:sword",
+  "config": {
+    "entrance": false,
+    "max_length": 16,
+    "max_tilt": 0.38,
+    "min_length": 9,
+    "thickness": 1,
+    "width": 3
+  }
+}

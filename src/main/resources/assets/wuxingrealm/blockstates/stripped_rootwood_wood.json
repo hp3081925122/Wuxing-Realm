@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "wuxingrealm:block/stripped_rootwood_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "wuxingrealm:block/stripped_rootwood_wood"
+    },
+    "axis=z": {
+      "model": "wuxingrealm:block/stripped_rootwood_wood",
+      "x": 90
+    }
+  }
+}

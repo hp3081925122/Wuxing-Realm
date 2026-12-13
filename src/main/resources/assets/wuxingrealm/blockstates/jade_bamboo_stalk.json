@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "leaves=none": [
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk"
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk",
+        "y": 90
+      }
+    ],
+    "leaves=small": [
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk_small"
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk_small",
+        "y": 90
+      }
+    ],
+    "leaves=large": [
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk_large"
+      },
+      {
+        "model": "wuxingrealm:block/jade_bamboo_stalk_large",
+        "y": 90
+      }
+    ]
+  }
+}

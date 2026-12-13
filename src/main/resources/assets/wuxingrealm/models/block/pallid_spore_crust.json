@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "wuxingrealm:block/pallid_spore_crust"
+  }
+}

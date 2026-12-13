@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "wuxingrealm:block/petrified_root_stone_top",
+    "side": "wuxingrealm:block/petrified_root_stone"
+  }
+}

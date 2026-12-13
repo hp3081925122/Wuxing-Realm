@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "wuxingrealm:block/fire_geyser_dormant"
+    },
+    "stage=1": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=2": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=3": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=4": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=5": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=6": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    },
+    "stage=7": {
+      "model": "wuxingrealm:block/fire_geyser_active"
+    }
+  }
+}

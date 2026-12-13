@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wuxingrealm:block/jade_pad"
+      },
+      {
+        "model": "wuxingrealm:block/jade_pad",
+        "y": 90
+      },
+      {
+        "model": "wuxingrealm:block/jade_pad",
+        "y": 180
+      },
+      {
+        "model": "wuxingrealm:block/jade_pad",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "wuxingrealm:metal",
+  "config": {
+    "type": "magnetic_floating_ring"
+  }
+}

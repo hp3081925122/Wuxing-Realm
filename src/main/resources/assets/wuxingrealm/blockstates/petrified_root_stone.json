@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "wuxingrealm:block/petrified_root_stone_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "wuxingrealm:block/petrified_root_stone"
+    },
+    "axis=z": {
+      "model": "wuxingrealm:block/petrified_root_stone_horizontal",
+      "x": 90
+    }
+  }
+}
