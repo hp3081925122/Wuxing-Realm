@@ -1,0 +1,23 @@
+.gradle/
+build/
+out/
+run/
+runs/
+run-data/
+logs/
+bin/
+.idea/
+*.iml
+*.ipr
+*.iws
+eclipse/
+.classpath
+.project
+.settings/
+*.log
+.DS_Store
+Thumbs.db
+
+# 独立版本工作树目录（各版本由独立分支跟踪）
+1211-neoforge-WuxingRealm/
+*-WuxingRealm/
